@@ -4,9 +4,11 @@ It builds upon the existing JSON structure used in the
 [molecular manifest](https://github.com/oncoscape/TCGAarchive/blob/master/manifests/os.ucsc.molecular.manifest.json).
 
 ## Design motivation
-The motivation behind extending the current structure is to enable asynchronous processing of jobs, provide job status updates, and create a provenance trail for job execution (by linking the job with associated logs that were generated during the execution), and lastly to have the ability to backtrack from data in the DB to a job that led to its creation (more provenance)
-
+The motivation behind extending the current structure is to enable asynchronous processing of jobs, provide job status updates, and create a provenance trail for job execution (by linking the job with associated logs that were generated during the execution), and lastly to have the ability to backtrack from data in the DB to a job that led to its creation (more provenance). 
 ## What is getting added?
+
+Here is the [architecture overview](https://github.com/mettadatalabs1/oncoscape-datapipeline/blob/master/architecture/job_creation.pdf) for the job creation process.
+
 
 The current structure for describing a job manifest is:
 
@@ -107,6 +109,6 @@ A molecular processing job can have these valid states:
 9. COMPLETED: The job is no longer running. COMPLETED can either means a successful termination or a system error that halted. 
 10. FAILED: A system error has caused the job to abort. Note that we do not mark file errors such as invalid schema format or invalid Hugo lookup as FAILED.
 
-## Architecture overview for creating a new job
 
-![Architecture overview](oncoscape-datapipeline/architecture/job_creation.pdf)
+
+
