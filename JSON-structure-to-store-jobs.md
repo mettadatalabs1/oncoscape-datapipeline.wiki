@@ -109,4 +109,4 @@ A molecular processing job can have these valid states:
 
 ## Architecture overview for creating a new job
 
-![Architecture overview](https://github.com/mettadatalabs1/oncoscape-datapipeline/blob/master/architecture/job_creation.pdf)
+![Architecture overview](oncoscape-datapipeline/architecture/job_creation.pdf)
